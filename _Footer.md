@@ -1,0 +1,1 @@
+Earthquake 6.2 or (6.5) R in the 67 km W of Namatanai, Papua New Guinea /03:12:08.8 2016-06-22![](http://maps.googleapis.com/maps/api/staticmap?maptype=terrain&center=-3.56,151.84&zoom=4&size=600x500&sensor=false&markers=icon:http://www.world-earthquakes.com/img/point.png|-3.56,151.84)
