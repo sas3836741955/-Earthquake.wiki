@@ -1,0 +1,2 @@
+Earthquake 6.1 or (6.4) R in the 1853 km E of Saint John’s, Antigua and Barbuda /12:26:34.6 2016-06-21
+![](http://maps.googleapis.com/maps/api/staticmap?maptype=terrain&center=22.58,-45.11&zoom=4&size=600x500&sensor=false&markers=icon:http://www.world-earthquakes.com/img/point.png|22.58,-45.11)
